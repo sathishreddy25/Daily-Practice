@@ -1,0 +1,92 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+
+<title>Student Activity Portal</title>
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+<header>
+<h1>Student Activity Portal</h1>
+<nav aria-label="Main navigation">
+<a href="#events">Events</a>
+<a href="#register">Register</a>
+</nav>
+</header>
+<main id="main">
+<section aria-labelledby="events-heading">
+<h2 id="events-heading">Upcoming activities</h2>
+<article>
+<h3>Design Lab Open Studio</h3>
+<p>Tuesday, 4:00 PM - Student Design Lab</p>
+</article>
+<article>
+<h3>Campus Nature Walk</h3>
+<p>Thursday, 6:30 AM - Main Garden</p>
+</article>
+<article>
+<h3>Student Food Share</h3>
+<p>Friday, 3:00 PM - Student Union</p>
+</article>
+</section>
+
+<section id="register" aria-labelledby="form-heading">
+<h2 id="form-heading">Register for an activity</h2>
+<form>
+<p>
+<label for="name">Full name</label>
+<input id="name" name="name" autocomplete="name" required>
+</p>
+<p>
+<label for="email">University email</label>
+<input id="email" name="email" type="email" required>
+</p>
+<p>
+<label for="student-id">Student ID</label>
+<input id="student-id" name="student-id" required>
+</p>
+<p>
+<label for="activity">Activity</label>
+<select id="activity" name="activity" required>
+<option value="">Choose an activity</option>
+<option>Design Lab</option>
+<option>Nature Walk</option>
+<option>Food Share</option>
+</select>
+</p>
+<fieldset>
+<legend>Preferred session</legend>
+<input type="radio" id="morning" name="session" value="morning" required>
+<label for="morning">Morning</label>
+<input type="radio" id="afternoon" name="session" value="afternoon">
+<label for="afternoon">Afternoon</label>
+<input type="radio" id="evening" name="session" value="evening">
+<label for="evening">Evening</label>
+</fieldset>
+<fieldset>
+<legend>Interests</legend>
+<input type="checkbox" id="creative" name="interest" value="creative">
+<label for="creative">Creative</label>
+<input type="checkbox" id="outdoors" name="interest" value="outdoors">
+<label for="outdoors">Outdoors</label>
+<input type="checkbox" id="community" name="interest" value="community">
+<label for="community">Community</label>
+</fieldset>
+<p>
+<label for="notes">Access needs or notes</label>
+<textarea id="notes" name="notes" rows="3"></textarea>
+</p>
+<button type="submit">Submit registration</button>
+</form>
+</section>
+<aside>
+<h2>About</h2>
+<p>Activities help students connect and take part in campus life.</p>
+</aside>
+</main>
+<footer>
+<p>University Student Activity Portal</p>
+</footer>
+</body>
+</html>
